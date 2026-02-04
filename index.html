@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Quiz App</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- START SCREEN -->
+  <div id="startScreen" class="start-screen">
+    <div class="start-card">
+      <div class="card-header">
+        <div class="card-toggle">
+          <label class="theme-switch">
+            <input type="checkbox" id="darkToggle">
+            <span class="slider">
+              <span class="knob">
+                <span class="knob-icon sun-icon"></span>
+                <span class="knob-icon moon-icon"></span>
+              </span>
+            </span>
+          </label>
+        </div>
+      </div>
+      <h1>Welcome to the Quiz!</h1>
+      <p>Test your knowledge and see how much you score.</p>
+      <button id="startBtn">Start Quiz</button>
+    </div>
+  </div>
+
+  <!-- QUIZ SCREEN -->
+  <div id="quizScreen" class="quiz-container hidden">
+    <div class="card-header">
+      <div class="top-bar">
+        <span id="progress-text">Question 1 / 7</span>
+      </div>
+      <div class="card-toggle">
+        <label class="theme-switch">
+          <input type="checkbox" id="darkToggleQuiz">
+          <span class="slider">
+            <span class="knob">
+              <span class="knob-icon sun-icon"></span>
+              <span class="knob-icon moon-icon"></span>
+            </span>
+          </span>
+        </label>
+      </div>
+    </div>
+
+    <div class="progress-bar">
+      <div id="progress"></div>
+    </div>
+
+    <div class="timer">
+      ⏱ <span id="time">10</span>s
+    </div>
+
+    <h2 id="question">Question goes here</h2>
+
+    <div class="options">
+      <label class="option">
+        <input type="radio" name="answer" value="0">
+        <span>Option 1</span>
+      </label>
+      <label class="option">
+        <input type="radio" name="answer" value="1">
+        <span>Option 2</span>
+      </label>
+      <label class="option">
+        <input type="radio" name="answer" value="2">
+        <span>Option 3</span>
+      </label>
+      <label class="option">
+        <input type="radio" name="answer" value="3">
+        <span>Option 4</span>
+      </label>
+    </div>
+
+    <button id="nextBtn">Next</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
